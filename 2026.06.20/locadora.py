@@ -8,6 +8,9 @@ o preço total a pagar, sabendo que o carro custa R$90 por dia e R$0,20 por Km r
 valor_dia_aluguel = float (input("Digite o valor da diária de aluguel: "))
 valor_km_aluguel = float (input("Digite o valor do km percorrido no aluguel: "))
 
+
+
+
 dias_aluguel = int(input("Digite quantos dias de aluguel: "))
 km_percorrido = float(input("Digite a quantidade de km percorrido: "))
 
